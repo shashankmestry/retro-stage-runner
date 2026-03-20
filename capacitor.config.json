@@ -1,0 +1,8 @@
+{
+  "appId": "com.rudugames.retrorunner",
+  "appName": "Retro Runner",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
